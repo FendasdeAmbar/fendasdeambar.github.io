@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário · Fendas de Âmbar</title>
+<meta name="description" content="RPG de ação em pixel art, grátis e sem anúncios, para Android e PC. Desça pelas fendas e mantenha a lanterna acesa.">
+<meta property="og:title" content="Fendas de Âmbar">
+<meta property="og:description" content="RPG de ação em pixel art, grátis e sem anúncios, para Android e PC. Desça pelas fendas e mantenha a lanterna acesa.">
+<meta property="og:image" content="img/capa.jpg">
+<meta name="theme-color" content="#15121c">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css?v=2">
+</head>
+<body class=larga>
+<header class="topo"><a href="./"><b>Fendas de Âmbar</b><span>Desça pelas fendas. Mantenha a lanterna acesa.</span></a></header>
+<div class="mesa">
+<div class="lado">
+<nav class="caixa"><button id="mb" aria-expanded="false" aria-controls="ml">Menu</button><div id="ml"><p>Notícias</p><a href="./">Novidades</a><a href="calendario.html" aria-current=page>Calendário</a><p>Jogo</p><a href="jogo.html">Conheça o jogo</a><a href="baixar.html">Baixar para PC</a><p>Guia</p><a href="primeiros-passos.html">Primeiros passos</a><a href="classes.html">Classes e habilidades</a><a href="experiencia.html">Tabela de experiência</a><p>Biblioteca</p><a href="bestiario.html">Bestiário</a><a href="mapa.html">Mapa</a><a href="musicas.html">Músicas</a><p>Ajuda</p><a href="ajuda.html">Dúvidas e suporte</a><a href="pais.html">Para os pais</a></div></nav>
+<div class="botoes"><a class="botao" href="https://play.google.com/store/apps/details?id=com.fendasdeambar.jogo"><b>Android</b><small>Grátis no Google Play</small></a><a class="botao" href="https://github.com/fendasdeambar/fendasdeambar.github.io/releases/latest/download/Fendas-de-Ambar-PC.zip"><b>Windows</b><small>Baixar · 61 MB</small></a></div>
+</div>
+<main>
+<section class="caixa"><h1>Calendário</h1><div class="dentro papel"><h3>Próximas noites da lua</h3><p>A lua do jogo é a lua do céu. Nestas datas, os lobos dos Bosques de Âmbar viram lobisomens e o Luar, o Uivo Branco, toma o Covil dos Lobos.</p><ul class="luas" id="luas"><li>Ligue o JavaScript para ver as datas.</li></ul></div></section><section class="caixa"><h2>O que se repete</h2><div class="dentro"><dl class="lista"><div><dt>Todo dia</dt><dd>Um monstro do dia dá 50% a mais de experiência e larga o dobro. O jogo escolhe um perto do seu nível; veja qual é no Bestiário do jogo.</dd></div><div><dt>A cada 5 minutos</dt><dd>Os líderes das áreas de caça voltam depois de vencidos.</dd></div><div><dt>A cada 10 minutos</dt><dd>Um certo chefe, num lugar que não está no mapa, volta.</dd></div></dl></div></section>
+</main>
+
+</div>
+<footer><p>Fendas de Âmbar é um jogo de Siriuz. Parte das imagens de fundo foi criada com ajuda de IA.</p><p><a href="privacidade.html">Política de privacidade</a><a href="mailto:fendasdeambar-suporte@googlegroups.com">Suporte</a><a href="en/calendar.html" lang="en">English</a></p></footer>
+<script>{const b=document.getElementById("mb");b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")}
+if(matchMedia("(hover:hover)").matches){let p=0;addEventListener("pointermove",e=>{if(!p)p=requestAnimationFrame(()=>{p=0;let s=document.body.style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")})},{passive:true})}
+const M=2551442.9,agora=Date.now()/1e3,F=new Intl.DateTimeFormat("pt-BR",{day:"numeric",month:"long"}),FA=new Intl.RelativeTimeFormat("pt-BR",{numeric:"auto"});
+let c=947182440+M/2;while(c+129600<agora)c+=M;
+document.getElementById("luas").replaceChildren(...Array.from({length:8},(_,i)=>{const m=(c+i*M)*1e3,a=new Date(m-1296e5),b=new Date(m+1296e5),li=document.createElement("li"),h=document.createElement("b"),s=document.createElement("span");h.textContent="{a} a {b}".replace("{a}",F.format(a)).replace("{b}",F.format(b));s.textContent=a.getTime()<=Date.now()?"Acontecendo agora":FA.format(Math.ceil((a-Date.now())/864e5),"day");li.append(h,s);return li}));</script>
+</body>
+</html>

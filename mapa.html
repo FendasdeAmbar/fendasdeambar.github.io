@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa · Fendas de Âmbar</title>
+<meta name="description" content="RPG de ação em pixel art, grátis e sem anúncios, para Android e PC. Desça pelas fendas e mantenha a lanterna acesa.">
+<meta property="og:title" content="Fendas de Âmbar">
+<meta property="og:description" content="RPG de ação em pixel art, grátis e sem anúncios, para Android e PC. Desça pelas fendas e mantenha a lanterna acesa.">
+<meta property="og:image" content="img/capa.jpg">
+<meta name="theme-color" content="#15121c">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="estilo.css?v=2">
+</head>
+<body class=larga>
+<header class="topo"><a href="./"><b>Fendas de Âmbar</b><span>Desça pelas fendas. Mantenha a lanterna acesa.</span></a></header>
+<div class="mesa">
+<div class="lado">
+<nav class="caixa"><button id="mb" aria-expanded="false" aria-controls="ml">Menu</button><div id="ml"><p>Notícias</p><a href="./">Novidades</a><a href="calendario.html">Calendário</a><p>Jogo</p><a href="jogo.html">Conheça o jogo</a><a href="baixar.html">Baixar para PC</a><p>Guia</p><a href="primeiros-passos.html">Primeiros passos</a><a href="classes.html">Classes e habilidades</a><a href="experiencia.html">Tabela de experiência</a><p>Biblioteca</p><a href="bestiario.html">Bestiário</a><a href="mapa.html" aria-current=page>Mapa</a><a href="musicas.html">Músicas</a><p>Ajuda</p><a href="ajuda.html">Dúvidas e suporte</a><a href="pais.html">Para os pais</a></div></nav>
+<div class="botoes"><a class="botao" href="https://play.google.com/store/apps/details?id=com.fendasdeambar.jogo"><b>Android</b><small>Grátis no Google Play</small></a><a class="botao" href="https://github.com/fendasdeambar/fendasdeambar.github.io/releases/latest/download/Fendas-de-Ambar-PC.zip"><b>Windows</b><small>Baixar · 61 MB</small></a></div>
+</div>
+<main>
+<section class="caixa"><h1>Mapa</h1><p class="dentro">O continente visto de cima. Embaixo dele ainda há túneis em oito camadas, e esses você descobre andando.</p><div class="mapa" tabindex="0" role="region" aria-label="Mapa"><div><img src="img/mapa.webp" width="1257" height="853" alt=""><b style="left:26.97%;top:55.57%">1</b><b style="left:61.34%;top:52.75%">2</b><b style="left:78.52%;top:47.13%">3</b><b style="left:9.07%;top:14.77%">?</b></div></div><p class="mini dica">Arraste o mapa para o lado para ver tudo.</p><ol class="dentro pinos segredo"><li><b>Vila de Âmbar</b> Onde a história começa. A fenda fica na praça.</li><li><b>Lacre, a Cidade Fechada</b> No meio do caminho para Vésper. Lá, magia é crime.</li><li><b>Vésper, o Santuário</b> A cidade sagrada, no deserto.</li><li><b>???</b> Só indo até lá para saber.</li></ol></section><section class="caixa"><h2>Regiões</h2><div class="dentro papel"><dl class="lista"><div><dt>Bosques de Âmbar</dt><dd>A oeste, em volta da Vila de Âmbar. Ratos, aranhas, goblins e ursos.</dd></div><div><dt>Costa Dourada</dt><dd>No centro, a caminho de Lacre. Caranguejos, contrabandistas e sapos do mangue.</dd></div><div><dt>Terras de Vésper</dt><dd>A leste, com o deserto. Escorpiões de cristal, múmias e lobos.</dd></div></dl></div></section>
+</main>
+
+</div>
+<footer><p>Fendas de Âmbar é um jogo de Siriuz. Parte das imagens de fundo foi criada com ajuda de IA.</p><p><a href="privacidade.html">Política de privacidade</a><a href="mailto:fendasdeambar-suporte@googlegroups.com">Suporte</a><a href="en/map.html" lang="en">English</a></p></footer>
+<script>{const b=document.getElementById("mb");b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")}
+if(matchMedia("(hover:hover)").matches){let p=0;addEventListener("pointermove",e=>{if(!p)p=requestAnimationFrame(()=>{p=0;let s=document.body.style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")})},{passive:true})}
+const m=document.querySelector(".mapa");m.scrollLeft=m.scrollWidth*.12;</script>
+</body>
+</html>

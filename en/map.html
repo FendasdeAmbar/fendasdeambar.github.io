@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map · Amber Rifts</title>
+<meta name="description" content="A free, ad-free pixel-art action RPG for Android and PC. Go down the rifts and keep your lantern lit.">
+<meta property="og:title" content="Amber Rifts">
+<meta property="og:description" content="A free, ad-free pixel-art action RPG for Android and PC. Go down the rifts and keep your lantern lit.">
+<meta property="og:image" content="../img/capa.jpg">
+<meta name="theme-color" content="#15121c">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../estilo.css?v=2">
+</head>
+<body class=larga>
+<header class="topo"><a href="./"><b>Amber Rifts</b><span>Go down the rifts. Keep your lantern lit.</span></a></header>
+<div class="mesa">
+<div class="lado">
+<nav class="caixa"><button id="mb" aria-expanded="false" aria-controls="ml">Menu</button><div id="ml"><p>News</p><a href="./">News</a><a href="calendar.html">Calendar</a><p>Game</p><a href="game.html">About the game</a><a href="download.html">Download for PC</a><p>Guide</p><a href="first-steps.html">First steps</a><a href="classes.html">Classes and skills</a><a href="experience.html">Experience table</a><p>Library</p><a href="bestiary.html">Bestiary</a><a href="map.html" aria-current=page>Map</a><a href="music.html">Music</a><p>Help</p><a href="help.html">Questions and support</a><a href="parents.html">For parents</a></div></nav>
+<div class="botoes"><a class="botao" href="https://play.google.com/store/apps/details?id=com.fendasdeambar.jogo"><b>Android</b><small>Free on Google Play</small></a><a class="botao" href="https://github.com/fendasdeambar/fendasdeambar.github.io/releases/latest/download/Fendas-de-Ambar-PC.zip"><b>Windows</b><small>Download · 61 MB</small></a></div>
+</div>
+<main>
+<section class="caixa"><h1>Map</h1><p class="dentro">The continent from above. Under it there are tunnels in eight layers, and those you discover on foot.</p><div class="mapa" tabindex="0" role="region" aria-label="Map"><div><img src="../img/mapa.webp" width="1257" height="853" alt=""><b style="left:26.97%;top:55.57%">1</b><b style="left:61.34%;top:52.75%">2</b><b style="left:78.52%;top:47.13%">3</b><b style="left:9.07%;top:14.77%">?</b></div></div><p class="mini dica">Drag the map sideways to see all of it.</p><ol class="dentro pinos segredo"><li><b>Amber Village</b> Where the story begins. The rift is in the square.</li><li><b>Lacre, the Closed City</b> Halfway to Vesper. Magic is a crime there.</li><li><b>Vesper, the Sanctuary</b> The sacred city, in the desert.</li><li><b>???</b> You have to go there to find out.</li></ol></section><section class="caixa"><h2>Regions</h2><div class="dentro papel"><dl class="lista"><div><dt>Amber Woods</dt><dd>To the west, around Amber Village. Rats, spiders, goblins and bears.</dd></div><div><dt>Golden Coast</dt><dd>In the middle, on the way to Lacre. Crabs, smugglers and swamp toads.</dd></div><div><dt>Vesper Lands</dt><dd>To the east, with the desert. Crystal scorpions, mummies and wolves.</dd></div></dl></div></section>
+</main>
+
+</div>
+<footer><p>Amber Rifts is a game by Siriuz. Some background art was made with the help of AI.</p><p><a href="privacy.html">Privacy policy</a><a href="mailto:fendasdeambar-suporte@googlegroups.com">Support</a><a href="../mapa.html" lang="pt-BR">Português</a></p></footer>
+<script>{const b=document.getElementById("mb");b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")}
+if(matchMedia("(hover:hover)").matches){let p=0;addEventListener("pointermove",e=>{if(!p)p=requestAnimationFrame(()=>{p=0;let s=document.body.style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")})},{passive:true})}
+const m=document.querySelector(".mapa");m.scrollLeft=m.scrollWidth*.12;</script>
+</body>
+</html>

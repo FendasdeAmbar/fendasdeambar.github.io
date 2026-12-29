@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar · Amber Rifts</title>
+<meta name="description" content="A free, ad-free pixel-art action RPG for Android and PC. Go down the rifts and keep your lantern lit.">
+<meta property="og:title" content="Amber Rifts">
+<meta property="og:description" content="A free, ad-free pixel-art action RPG for Android and PC. Go down the rifts and keep your lantern lit.">
+<meta property="og:image" content="../img/capa.jpg">
+<meta name="theme-color" content="#15121c">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../estilo.css?v=2">
+</head>
+<body class=larga>
+<header class="topo"><a href="./"><b>Amber Rifts</b><span>Go down the rifts. Keep your lantern lit.</span></a></header>
+<div class="mesa">
+<div class="lado">
+<nav class="caixa"><button id="mb" aria-expanded="false" aria-controls="ml">Menu</button><div id="ml"><p>News</p><a href="./">News</a><a href="calendar.html" aria-current=page>Calendar</a><p>Game</p><a href="game.html">About the game</a><a href="download.html">Download for PC</a><p>Guide</p><a href="first-steps.html">First steps</a><a href="classes.html">Classes and skills</a><a href="experience.html">Experience table</a><p>Library</p><a href="bestiary.html">Bestiary</a><a href="map.html">Map</a><a href="music.html">Music</a><p>Help</p><a href="help.html">Questions and support</a><a href="parents.html">For parents</a></div></nav>
+<div class="botoes"><a class="botao" href="https://play.google.com/store/apps/details?id=com.fendasdeambar.jogo"><b>Android</b><small>Free on Google Play</small></a><a class="botao" href="https://github.com/fendasdeambar/fendasdeambar.github.io/releases/latest/download/Fendas-de-Ambar-PC.zip"><b>Windows</b><small>Download · 61 MB</small></a></div>
+</div>
+<main>
+<section class="caixa"><h1>Calendar</h1><div class="dentro papel"><h3>Next moon nights</h3><p>The game's moon is the moon in the sky. On these dates, the wolves of the Amber Woods turn into werewolves and Luar, the White Howl, takes over the Wolf Den.</p><ul class="luas" id="luas"><li>Turn on JavaScript to see the dates.</li></ul></div></section><section class="caixa"><h2>What comes back</h2><div class="dentro"><dl class="lista"><div><dt>Every day</dt><dd>A monster of the day gives 50% more experience and drops double. The game picks one near your level; see which in the in-game Bestiary.</dd></div><div><dt>Every 5 minutes</dt><dd>Hunting ground leaders return after being beaten.</dd></div><div><dt>Every 10 minutes</dt><dd>A certain boss, somewhere off the map, returns.</dd></div></dl></div></section>
+</main>
+
+</div>
+<footer><p>Amber Rifts is a game by Siriuz. Some background art was made with the help of AI.</p><p><a href="privacy.html">Privacy policy</a><a href="mailto:fendasdeambar-suporte@googlegroups.com">Support</a><a href="../calendario.html" lang="pt-BR">Português</a></p></footer>
+<script>{const b=document.getElementById("mb");b.onclick=()=>b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")}
+if(matchMedia("(hover:hover)").matches){let p=0;addEventListener("pointermove",e=>{if(!p)p=requestAnimationFrame(()=>{p=0;let s=document.body.style;s.setProperty("--mx",e.clientX+"px");s.setProperty("--my",e.clientY+"px")})},{passive:true})}
+const M=2551442.9,agora=Date.now()/1e3,F=new Intl.DateTimeFormat("en",{day:"numeric",month:"long"}),FA=new Intl.RelativeTimeFormat("en",{numeric:"auto"});
+let c=947182440+M/2;while(c+129600<agora)c+=M;
+document.getElementById("luas").replaceChildren(...Array.from({length:8},(_,i)=>{const m=(c+i*M)*1e3,a=new Date(m-1296e5),b=new Date(m+1296e5),li=document.createElement("li"),h=document.createElement("b"),s=document.createElement("span");h.textContent="{a} to {b}".replace("{a}",F.format(a)).replace("{b}",F.format(b));s.textContent=a.getTime()<=Date.now()?"Happening now":FA.format(Math.ceil((a-Date.now())/864e5),"day");li.append(h,s);return li}));</script>
+</body>
+</html>
